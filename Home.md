@@ -5,6 +5,10 @@ Very basic documentation for now, still a lot left to build
 - Ropework Yarn commands follows syntax `<<(command) @ (parameters)>>` (the RopeworkManager is a GameObject named "@")
 - Ropework Yarn command parameters must be separated with commas
 
+## example Ropework Yarn script
+
+is in [Assets/Ropework/examples/yarnScripts/RopeworkExample.yarn.txt](https://github.com/radiatoryang/ropework/blob/master/Assets/Ropework/example/yarnScripts/RopeworkExample.yarn.txt)
+
 ## basic Ropework Yarn commands
 
 ### `<<Scene @ (spriteName)>>`
