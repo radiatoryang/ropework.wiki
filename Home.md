@@ -18,7 +18,7 @@ set background image to (spriteName)
 show (spriteName) at (0.5,0.5) in normalized screenspace
 
 ### `<<Show @ (spriteName),(x),(y)>>`
-show (spriteName) at (x,y) in normalized screenspace (0.0-1.0)... 0.0 is like 0% left / bottom of screen, 1.0 is like 100% right / top of screen... you can also use words like right/upper/top (0.25) or middle/center (0.5) or left/lower/bottom (0.75)
+show (spriteName) at (x,y) in normalized screenspace (0.0-1.0)... 0.0 is like 0% left / bottom of screen, 1.0 is like 100% right / top of screen... you can also use words like right/upper/top (0.75) or middle/center (0.5) or left/lower/bottom (0.25)
 
 ### `<<Hide @ (spriteName)>>`
 hide any sprites called (spriteName)
