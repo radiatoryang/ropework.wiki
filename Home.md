@@ -1,7 +1,7 @@
 Very basic documentation for now, still a lot left to build
 
-- for core Yarn and YarnSpinner commands, consult the YarnSpinner documentation
-- this wiki just covers extra Yarn commands implemented by Ropework
+- for core Yarn and YarnSpinner commands, consult the [YarnSpinner documentation](https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/README.md)
+- this wiki just covers the extra Yarn commands implemented by Ropework
 - Ropework Yarn commands follows syntax `<<(command) @ (parameters)>>` (the RopeworkManager is a GameObject named "@")
 - Ropework Yarn command parameters must be separated with commas
 
