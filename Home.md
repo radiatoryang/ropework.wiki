@@ -1,0 +1,21 @@
+Very basic documentation for now, still a lot left to build
+
+- for core Yarn and YarnSpinner commands, consult the YarnSpinner documentation
+- this wiki just covers extra Yarn commands implemented by Ropework
+- Ropework Yarn commands must have an "@" (the RopeworkManager is a GameObject named "@")
+- Ropework Yarn command parameters must be separated with commas
+
+## basic Ropework Yarn commands
+
+### <<Scene @ (spriteName)>>
+set background image to (spriteName)
+
+### <<Show @ (spriteName)>>
+show (spriteName) at (0.5,0.5) in normalized screenspace
+
+### <<Show @ (spriteName),(x),(y)>>
+show (spriteName) at (x,y) in normalized screenspace (0.0-1.0)... 0.0 is like 0% left / bottom of screen, 1.0 is like 100% right / top of screen... you can also use words like right/upper/top (0.25) or middle/center (0.5) or left/lower/bottom (0.75)
+
+### <<Hide @ (spriteName)>>
+hide any sprites called (spriteName)
+
