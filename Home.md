@@ -29,7 +29,8 @@ kind of like `<<Show>>` except it also has (actorName), which links the sprite t
 - also good for changing expressions, e.g. calling `<<Act @ Dog,dog_happy,left>>` and then `<<Act @ Dog,dog_sad>>` will change the Dog's sprite and preserve its positioning... this is better than tediously calling `<<Show @ dog_happy>>` and then `<<Hide @ dog_happy>>` and then `<<Show @ dog_sad>>`
 
 ### `<<ActExit @ (actorName)>>` (not implemented yet)
-hide any sprite with any name, as long as it was linked to (actorName)
+hide any sprite with any sprite name, as long as it was linked to (actorName)
+- for example, if you called `<<Act @ Cat,cat_happy>>` or `<<Act @ Cat,cat_sad>>`, then you could remove the cat with `<<ActExit @ Cat>>` and it doesn't matter whether it's happy or sad 
 
 
 # audio / video playback
