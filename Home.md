@@ -23,7 +23,7 @@ show (spriteName) at (x,y) in normalized screenspace (0.0-1.0)
 ### `<<Hide @ (spriteName)>>`
 hide any sprites called (spriteName)
 
-### `<<Act @ (actorName),(spriteName),(x),(y)>>`
+### `<<Act @ (actorName),(spriteName),(x),(y)>>` (implemented in v0.2.0)
 kind of like `<<Show>>` except it also has (actorName), which links the sprite to that character name
 - anytime a character named (actorName) talks in a Yarn script, this sprite will automatically highlight
 - also good for changing expressions, e.g. calling `<<Act @ Dog,dog_happy,left>>` and then `<<Act @ Dog,dog_sad>>` will change the Dog's sprite and preserve its positioning... this is better than tediously calling `<<Show @ dog_happy>>` and then `<<Hide @ dog_happy>>` and then `<<Show @ dog_sad>>`
