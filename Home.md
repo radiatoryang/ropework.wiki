@@ -41,9 +41,9 @@ plays an audio clip named (audioClipName)... if "loop" is present, it will loop 
 ### `<<AudioStop @ (audioClipName)>>` (not implemented yet)
 stop playing any active audio clip named (audioClipName)... if (audioClipName) is "*" then it will stop playing all audio clips with any name
 
-### `<<Video @ (videoClipName),(layer),("loop")>>` (not implemented yet)
+### `<<Video @ (videoClipName),("foreground"/"background"),("loop")>>` (not implemented yet)
 plays a full screen video clip named (videoClipName)... if "loop" is present, it will loop the video until stopped
-- (layer) can be "foreground" (blocks all sprites but not text) or "background" (only blocks background image)... defaults to "foreground"
+- your video can play on "foreground" layer (blocks all sprites but not text) or "background" layer (only blocks background image)... if omitted, defaults to "foreground"
 
 ### `VideoStop @ (videoClipName)>>` (not implemented yet)
 stop playing any active video clip named (videoClipName)... if (videoClipName) is "*" then it will stop playing all video clips with any name
