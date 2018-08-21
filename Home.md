@@ -2,6 +2,12 @@
 - this wiki just covers the extra Yarn commands implemented by Ropework
 - Ropework Yarn commands follows syntax `<<(command) @ (parameters)>>` (the RopeworkManager is a GameObject named "@")
 
+# double check your sprite import settings
+- for reference, the example character sprites are about 600 x 1200 pixels... its import settings look like:
+     - Texture Type: Sprite
+     - Pixels Per Unit: 165 (you should try different numbers to see what works)
+     - Pivot: Bottom
+
 # example Ropework Yarn script
 
 is in [Assets/Ropework/examples/yarnScripts/RopeworkSimpleExample.yarn.txt](https://github.com/radiatoryang/ropework/blob/master/Assets/Ropework/example/yarnScripts/RopeworkSimpleExample.yarn.txt)
