@@ -4,7 +4,7 @@
 
 # example Ropework Yarn script
 
-is in [Assets/Ropework/examples/yarnScripts/RopeworkExample.yarn.txt](https://github.com/radiatoryang/ropework/blob/master/Assets/Ropework/example/yarnScripts/RopeworkExample.yarn.txt)
+is in [Assets/Ropework/examples/yarnScripts/RopeworkSimpleExample.yarn.txt](https://github.com/radiatoryang/ropework/blob/master/Assets/Ropework/example/yarnScripts/RopeworkSimpleExample.yarn.txt)
 
 # basic Ropework Yarn commands
 
