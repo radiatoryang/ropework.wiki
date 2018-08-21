@@ -49,7 +49,7 @@ fades the screen to a certain color, could be a fade in or a fade out depending 
 - by default with no parameters (`<<Fade @>>`) will fade to black over 1.0 seconds
 - (HTMLcolor) is a web hex color (like "#ffffff") or a common color keyword (like "white")
 
-### `<<FadeIn @ (fadeTime=1.0)>>
+### `<<FadeIn @ (fadeTime=1.0)>>`
 useful shortcut for fading in, no matter what the previous fade settings were... equivalent to calling something like `<<Fade @ black, -1, 0.0, 1.0>>` (where startOpacity=-1 means it will reuse the last fade command's colors and opacity)
 
 # audio playback
