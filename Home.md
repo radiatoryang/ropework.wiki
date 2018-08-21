@@ -43,14 +43,14 @@ horizontally flips an actor or sprite, in case you need to make your characters 
 ### `<<Move @ (actorOrSpriteName), (xPosition), (yPosition), (moveTime)>>`
 animates / slides an actor or sprite toward a new position, good for animating walking or running
 - (moveTime) is how long it will take to move from current position to new position, in seconds
-- for notes on (xPosition) and (yPosition), see entry for <<Show>> above
-- KNOWN BUG: not recommended to use this at the same time as a <<Shake>> call... let the previous call finish, first
+- for notes on (xPosition) and (yPosition), see entry for `<<Show>>` above
+- KNOWN BUG: not recommended to use this at the same time as a `<<Shake>>` call... let the previous call finish, first
 
 ### `<<Shake @ (actorOrSpriteName),(shakeTime=0.5)>>`
 shakes an actor or a sprite, good for when someone is surprised or angry or laughing
 - if shakeTime isn't specified, the default value 0.5 means "shake this object at 50% strength for 0.5 seconds"
 - a shakeTime=1.0 means "shake this object at 100% for 1.0 seconds", and so on
-- KNOWN BUG: not recommended to use this at the same time as a <<Move>> call... let the previous call finish, first
+- KNOWN BUG: not recommended to use this at the same time as a `<<Move>>` call... let the previous call finish, first
 
 ### `<<Fade @ (HTMLcolor=black), (startOpacity=0.0), (endOpacity=1.0), (fadeTime=1.0)>>`
 fades the screen to a certain color, could be a fade in or a fade out depending on how you use it
@@ -71,7 +71,7 @@ plays an audio clip named (audioClipName) at volume (0.0-1.0)
 stop playing any active audio clip named (audioClipName)
 
 ### `<<StopAudioAll @>>`
-stops playing all sounds
+stops playing all sounds, no parameters
 
 
 
