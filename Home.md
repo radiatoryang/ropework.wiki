@@ -37,6 +37,9 @@ very useful... kind of like `<<Show>>` except it also has (actorName), which lin
 
 # visual effects
 
+### `<<Flip @ (actorOrSpriteName)>>`
+horizontally flips an actor or sprite, in case you need to make your characters look around or whatever
+
 ### `<<Move @ (actorOrSpriteName), (xPosition), (yPosition), (moveTime)>>`
 animates / slides an actor or sprite toward a new position, good for animating walking or running
 - (moveTime) is how long it will take to move from current position to new position, in seconds
