@@ -13,6 +13,7 @@
 is in [Assets/Ropework/examples/yarnScripts/RopeworkSimpleExample.yarn.txt](https://github.com/radiatoryang/ropework/blob/master/Assets/Ropework/example/yarnScripts/RopeworkSimpleExample.yarn.txt)
 
 # basic Ropework Yarn commands
+HOW TO READ THIS: for example, with `<<Show @ (spriteName), (x=0.5), (y=0.5)>>`, the `"=0.5"` is a default value used if you don't specify a number yourself
 
 ### `<<Scene @ (spriteName)>>`
 set background image to (spriteName)
